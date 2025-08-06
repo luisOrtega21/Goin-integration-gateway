@@ -1,0 +1,60 @@
+version: '3.4'
+
+services:
+  goin.tablemicroservice:
+    image: ${DOCKER_REGISTRY-}goin
+    build:
+      context: .
+      dockerfile: ../../Backend/TablesMicroserviceRepo/TableMicroserviceRepo/Dockerfile
+  goin.productmicroservice:
+    image: ${DOCKER_REGISTRY-}goin
+    build:
+      context: .
+      dockerfile: ../../Backend/ProductsMicroserviceRepo/GoIn.ProductMicroservice/Dockerfile
+
+  goin.purchasesmicroservice:
+    image: ${DOCKER_REGISTRY-}goin
+    build:
+      context: .
+      dockerfile: ../../Backend/PurchaseMicroserviceRepo/Dockerfile
+
+  goin.employeesmicroservice:
+    image: ${DOCKER_REGISTRY-}goin
+    build:
+      context: .
+      dockerfile: ../../Backend/EmployeesMicroserviceRepo/Dockerfile
+
+  goin.emailmicroservice:
+    image: ${DOCKER_REGISTRY-}goin
+    build:
+      context: .
+      dockerfile: ../../Backend/EmailMicroserviceRepo/GoIn.EmailMicroservice/Dockerfile
+
+  goin.clientsmicroservice:
+    image: ${DOCKER_REGISTRY-}goin
+    build:
+      context: .
+      dockerfile: ../../Backend/ClientsMicroserviceRepo/Dockerfile
+
+  goin.billingmicroservice:
+    image: ${DOCKER_REGISTRY-}goin
+    build:
+      context: .
+      dockerfile: ../../Backend/BillingMicroserviceRepo/Dockerfile
+
+  goin.authenticationmicroservice:
+    image: ${DOCKER_REGISTRY-}goin
+    build:
+      context: .
+      dockerfile: ../../Backend/AuthenticationMicroserviceRepo/GoIn.AuthenticationMicroservice/Dockerfile
+
+networks:
+  default:
+    external:
+      name: goInNetwork
+
+
+
+
+
+

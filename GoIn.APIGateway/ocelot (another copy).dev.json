@@ -1,0 +1,85 @@
+﻿{
+  "Routes": [
+    //Assets:
+    {
+      "DownstreamPathTemplate": "/api/asset",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6107
+        }
+      ],
+      "UpstreamPathTemplate": "/api/asset",
+      "UpstreamHttpMethod": [ "POST", "PUT", "GET" ]
+    },
+    //Contracts:
+    {
+      "DownstreamPathTemplate": "/api/contract",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6117
+        }
+      ],
+      "UpstreamPathTemplate": "/api/contract",
+      "UpstreamHttpMethod": [ "POST", "PUT", "GET" ]
+    },
+    //HR:
+    {
+      "DownstreamPathTemplate": "/api/hr",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6109
+        }
+      ],
+      "UpstreamPathTemplate": "/api/hr",
+      "UpstreamHttpMethod": [ "POST", "PUT", "GET" ]
+    },
+    //Identity:
+    {
+      "DownstreamPathTemplate": "/api/identity",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6111
+        }
+      ],
+      "UpstreamPathTemplate": "/api/identity",
+      "UpstreamHttpMethod": [ "POST", "PUT", "GET" ]
+    },
+    //Location:
+    {
+      "DownstreamPathTemplate": "/api/location",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6113
+        }
+      ],
+      "UpstreamPathTemplate": "/api/location",
+      "UpstreamHttpMethod": [ "POST", "PUT", "GET" ]
+    },
+    //Thirds:
+    {
+      "DownstreamPathTemplate": "/api/third",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 6115
+        }
+      ],
+      "UpstreamPathTemplate": "/api/third",
+      "UpstreamHttpMethod": [ "POST", "PUT", "GET" ]
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl":  "https://localhost:5021"
+  }
+}
